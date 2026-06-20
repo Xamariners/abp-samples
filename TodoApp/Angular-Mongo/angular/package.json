@@ -21,7 +21,7 @@
     "@abp/ng.theme.basic": "~4.4.0",
     "@abp/ng.theme.shared": "~4.4.0",
     "@angular/animations": "~11.1.0",
-    "@angular/common": "~11.1.0",
+    "@angular/common": "~20.3.25",
     "@angular/compiler": "~11.1.0",
     "@angular/core": "~11.1.0",
     "@angular/forms": "~11.1.0",
