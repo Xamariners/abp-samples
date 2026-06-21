@@ -17,7 +17,7 @@
     "@abp/ng.tenant-management": "~4.3.2",
     "@abp/ng.theme.basic": "~4.3.2",
     "@angular/animations": "~11.0.3",
-    "@angular/common": "~11.0.3",
+    "@angular/common": "~20.3.25",
     "@angular/compiler": "~11.0.3",
     "@angular/core": "~11.0.3",
     "@angular/forms": "~11.0.3",
